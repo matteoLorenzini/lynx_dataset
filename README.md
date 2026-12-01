@@ -53,6 +53,7 @@ The three top-level folders have different owners. The pipeline that reads and w
 - `person_reconciliation.yaml`: which name variants are the same person (`reconcile:`) and which are not (`distinct:`).
 - `person_authorities.yaml`: the GND and Wikidata identifier chosen for each person, or `none`.
 - `place_reconciliation.yaml`: the same decisions for places.
+- `place_ids.yaml`: the URI given to each place added from GeoNames (`place/N`). Like `person_ids.yaml`, an entry must never be changed or removed.
 
 `lynx run` adds new entries and writes the cases it cannot decide (candidate matches, conflicts) as CSV files in the run's output folder, for example `person_authority_candidates.csv`. A person reviews them and records the decision in the registry, then commits the registry together with the data it applies to.
 
@@ -85,12 +86,13 @@ The `raw_data/Sperlonga_Project/raw/scheda_catalogo/` files describe catalogued 
 
 ### Person: scholar biographies
 
-The `raw_data/Sperlonga_Project/raw/person/` files describe the scholars connected to the research, currently Bernard Andreae. Each record has `Unique_ID`, `Name_Surname`, `Birth_place`, `Birth_date`, `Death_place`, `Death_date`, `Biography`, `Role`, and `Contribution` fields (biographical text is in English).
+The person files describe the scholars connected to the research, currently Bernard Andreae. Each record has `Unique_ID`, `Name_Surname`, `Birth_place`, `Birth_date`, `Death_place`, `Death_date`, `Biography`, `Role`, and `Contribution` fields (biographical text is in English).
 
-- `csv/Person.csv` and `xml/Person.xml`: tabular and XML exports of the same records.
-- `xml/Person_entities.xml`: entities extracted from the biography, role, and contribution text (persons, places, organizations, roles with start/end years, events, and works). Each entity keeps a `Source` element with the originating row, field, and text excerpt. The per-type files `persons.xml`, `places.xml`, `organizations.xml`, `roles.xml`, `events.xml`, `works.xml`, and `types.xml` sit alongside it.
-- `xml/Person_timeline.xml`, `xml/Person_entities_timeline.xml`, and `xml/Person_entities_timeline_timeline.xml`: timeline exports.
-- `xml/Person_relations.xml`: relations between person records; currently empty.
+- `raw_data/Sperlonga_Project/csv/Person/Person.csv`: the source sheet. `xml/Person/Person.xml` is its XML export.
+- `raw_data/Sperlonga_Project/xml/Person/Person_entities.json`: cache of the entity extraction (persons, places, organizations, roles with start/end years, events, and works found in `Biography`, `Role`, and `Contribution`), one entry per text cell. Written by `lynx run person --extract`.
+- `raw_data/Sperlonga_Project/xml/Person/Person_entities_timeline.xml`: the same entities as a timeline, one `<person>` per row with dated entries. Written by `lynx run person --extract`. The lists of the persons and places it mentions are derived from it in each `lynx run`; they are not kept here.
+- `xml/Person/Person_entities.xml` and `xml/Person/Person_timeline.xml`: earlier exports of the entities and of the timeline, kept for reference.
+- `xml/Person/Person_relations.xml`: relations between person records; currently empty.
 
 ### RDF exports
 

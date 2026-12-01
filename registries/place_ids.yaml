@@ -1,0 +1,10 @@
+# URI of each place added by `lynx places`, keyed by the source place id (written by lynx places).
+# Do not change or remove an entry: the URI is used in the published RDF. To link a source place to
+# an existing entity instead, add it to the reconcile: section of place_reconciliation.yaml.
+
+italy: http://www.lynx.com/resource/place/4
+marburg: http://www.lynx.com/resource/place/5
+bonn: http://www.lynx.com/resource/place/6
+bochum: http://www.lynx.com/resource/place/7
+rome: http://www.lynx.com/resource/place/8
+baiae: http://www.lynx.com/resource/place/9
