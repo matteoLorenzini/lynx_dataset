@@ -33,8 +33,28 @@ These datasets document archaeological research promoted by the LYNX research un
 │   └── Sperlonga_Project/
 │       ├── E18/{v1.1,v1.2}/
 │       └── E21/v1.1/
+├── registries/                        # identity decisions (see below)
 └── LICENSE
 ```
+
+## Who writes each folder
+
+The three top-level folders have different owners. The pipeline that reads and writes them is the `lynx` command in [source-data-transformer](https://github.com/matteoLorenzini/source-data-transformer).
+
+| Folder | Written by | Contents |
+| --- | --- | --- |
+| `raw_data/` | people | Source exports (CSV, XML, images). Edit or replace these by hand; `lynx` only reads them. |
+| `registries/` | `lynx run`, checked by people | Decisions that keep identifiers stable across runs. |
+| `processed_data/` | `lynx run --publish` only | Released RDF, one `vX.Y` folder per release. Do not edit by hand. |
+
+`registries/` holds:
+
+- `person_ids.yaml`: the `Unique_ID` assigned to each person missing from the sheet. The ID becomes the person's URI, so an entry must never be changed or removed.
+- `person_reconciliation.yaml`: which name variants are the same person (`reconcile:`) and which are not (`distinct:`).
+- `person_authorities.yaml`: the GND and Wikidata identifier chosen for each person, or `none`.
+- `place_reconciliation.yaml`: the same decisions for places.
+
+`lynx run` adds new entries and writes the cases it cannot decide (candidate matches, conflicts) as CSV files in the run's output folder, for example `person_authority_candidates.csv`. A person reviews them and records the decision in the registry, then commits the registry together with the data it applies to.
 
 Files ending in `_sample.xml` (and `sample_us*.rdf`) are reduced excerpts of the corresponding full exports, intended for quick inspection and testing.
 
