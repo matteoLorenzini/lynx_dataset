@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scheda>
+  <row index="3">
+    <Unique_ID>50233</Unique_ID>
+    <Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_234</Project_ID>
+    <Attaches_to/>
+    <Attaches_to_Project_ID/>
+    <Similar_to>SPE_237</Similar_to>
+    <Similar_to_Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_237</Similar_to_Project_ID>
+    <Similar_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50236</Similar_to_ID>
+  </row>
+  <row index="4">
+    <Unique_ID>50234</Unique_ID>
+    <Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_235</Project_ID>
+    <Attaches_to>SPE_236</Attaches_to>
+    <Attaches_to_Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_236</Attaches_to_Project_ID>
+    <Attaches_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50235</Attaches_to_ID>
+    <Similar_to/>
+    <Similar_to_Project_ID/>
+  </row>
+  <row index="8">
+    <Unique_ID>50274</Unique_ID>
+    <Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_275</Project_ID>
+    <Attaches_to/>
+    <Attaches_to_Project_ID/>
+    <Similar_to>SPE_276-SPE_277; SPE_279; SPE_333</Similar_to>
+    <Similar_to_Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_279; http://www.lynx.com/resource/cultural-heritage-object/SPE_333</Similar_to_Project_ID>
+    <Similar_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50279</Similar_to_ID>
+    <Similar_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50278</Similar_to_ID>
+  </row>
+  <row index="9">
+    <Unique_ID>50275</Unique_ID>
+    <Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_276</Project_ID>
+    <Attaches_to/>
+    <Attaches_to_Project_ID/>
+    <Similar_to>SPE_277; SPE_279; SPE_333</Similar_to>
+    <Similar_to_Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_277; http://www.lynx.com/resource/cultural-heritage-object/SPE_279; http://www.lynx.com/resource/cultural-heritage-object/SPE_333</Similar_to_Project_ID>
+    <Similar_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50276</Similar_to_ID>
+    <Similar_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50279</Similar_to_ID>
+    <Similar_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50278</Similar_to_ID>
+  </row>
+  <row index="10">
+    <Unique_ID>50276</Unique_ID>
+    <Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_277</Project_ID>
+    <Attaches_to/>
+    <Attaches_to_Project_ID/>
+    <Similar_to>SPE_275-SPE_276; SPE_279; SPE_333</Similar_to>
+    <Similar_to_Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_279; http://www.lynx.com/resource/cultural-heritage-object/SPE_333</Similar_to_Project_ID>
+    <Similar_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50279</Similar_to_ID>
+    <Similar_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50278</Similar_to_ID>
+  </row>
+  <row index="12">
+    <Unique_ID>50279</Unique_ID>
+    <Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_279</Project_ID>
+    <Attaches_to/>
+    <Attaches_to_Project_ID/>
+    <Similar_to>SPE_275-SPE_277</Similar_to>
+    <Similar_to_Project_ID/>
+  </row>
+  <row index="13">
+    <Unique_ID>50278</Unique_ID>
+    <Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_333</Project_ID>
+    <Attaches_to>SPE_279</Attaches_to>
+    <Attaches_to_Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_279</Attaches_to_Project_ID>
+    <Attaches_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50279</Attaches_to_ID>
+    <Similar_to>SPE_275-SPE_277; SPE_279</Similar_to>
+    <Similar_to_Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_279</Similar_to_Project_ID>
+    <Similar_to_ID>http://www.lynx.com/resource/cultural-heritage-object/50279</Similar_to_ID>
+  </row>
+  <row index="18">
+    <Unique_ID>50284</Unique_ID>
+    <Project_ID>http://www.lynx.com/resource/cultural-heritage-object/SPE_284</Project_ID>
+    <Attaches_to>SPE_255</Attaches_to>
+    <Attaches_to_Project_ID/>
+    <Similar_to/>
+    <Similar_to_Project_ID/>
+  </row>
+</scheda>

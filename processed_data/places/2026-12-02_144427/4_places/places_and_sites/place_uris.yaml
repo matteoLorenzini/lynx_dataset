@@ -1,0 +1,14 @@
+# URI of every place of the texts, keyed by the source place id (written by lynx places).
+# The person timeline uses these URIs for its places (entities.place_uris in person.yaml).
+
+marburg: http://www.lynx.com/resource/place/5
+italy: http://www.lynx.com/resource/place/4
+bonn: http://www.lynx.com/resource/place/6
+bochum: http://www.lynx.com/resource/place/7
+tiberius-s-villa-in-sperlonga: http://www.lynx.com/resource/site/1
+rome: http://www.lynx.com/resource/place/8
+baiae: http://www.lynx.com/resource/place/9
+graz-austria: http://www.lynx.com/resource/place/3
+livorno: http://www.lynx.com/resource/place/10
+firenze: http://www.lynx.com/resource/place/11
+roma: http://www.lynx.com/resource/place/8

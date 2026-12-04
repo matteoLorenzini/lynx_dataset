@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:lynx="http://www.lynx.com/resource/"
+    xmlns:crm="http://www.cidoc-crm.org/cidoc-crm/"
+    xmlns:pico="http://data.cochrane.org/ontologies/pico/"
+    xmlns:rs="http://www.researchspace.org/ontology/"
+    xmlns:rsres="http://www.researchspace.org/resource/">
+  <crm:E22_Human-Made_Object rdf:about="http://www.lynx.com/resource/artwork/d29">
+    <crm:P2_has_type>
+      <crm:E55_Type rdf:about="http://www.lynx.com/resource/artwork"/>
+    </crm:P2_has_type>
+    <crm:P1_is_identified_by>
+      <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/artwork/d29/identifier/d29">
+        <rdfs:label>d29</rdfs:label>
+        <crm:P2_has_type>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/artwork/identifier/inventory-number"/>
+        </crm:P2_has_type>
+      </crm:E42_Identifier>
+    </crm:P1_is_identified_by>
+    <crm:P1_is_identified_by>
+      <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/artwork/d29/identifier/324942">
+        <rdfs:label>324942</rdfs:label>
+        <crm:P2_has_type>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/artwork/identifier/oa-number"/>
+        </crm:P2_has_type>
+      </crm:E42_Identifier>
+    </crm:P1_is_identified_by>
+    <crm:P1_is_identified_by>
+      <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/artwork/d29/identifier/a">
+        <rdfs:label>a</rdfs:label>
+        <crm:P2_has_type>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/artwork/identifier/list"/>
+        </crm:P2_has_type>
+      </crm:E42_Identifier>
+    </crm:P1_is_identified_by>
+    <crm:P1_is_identified_by>
+      <crm:E33_E41_Linguistic_Appellation rdf:about="http://www.lynx.com/resource/artwork/d29/title">
+        <skos:prefLabel>Paesaggio con carretto e asino</skos:prefLabel>
+        <crm:P2_has_type>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/title"/>
+        </crm:P2_has_type>
+      </crm:E33_E41_Linguistic_Appellation>
+    </crm:P1_is_identified_by>
+    <crm:P108i_was_produced_by>
+      <crm:E12_Production rdf:about="http://www.lynx.com/resource/artwork/d29/production">
+        <crm:P14_carried_out_by>
+          <crm:E21_Person rdf:about="http://www.lynx.com/resource/person/b6fba18eeb63"/>
+        </crm:P14_carried_out_by>
+        <crm:P32_used_general_technique>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/technique/Olio%20su%20tavola">
+            <rdfs:label>Olio su tavola</rdfs:label>
+          </crm:E55_Type>
+        </crm:P32_used_general_technique>
+        <crm:P10_falls_within>
+          <crm:E4_Period rdf:about="http://www.lynx.com/resource/period/Terzo%20quarto%20del%20XIX%20secolo">
+            <rdfs:label>Terzo quarto del XIX secolo</rdfs:label>
+            <crm:P4_has_time-span>
+              <crm:E52_Time-Span rdf:about="http://www.lynx.com/resource/period/Terzo%20quarto%20del%20XIX%20secolo/time-span">
+                <rdfs:label>Terzo quarto del XIX secolo</rdfs:label>
+                <crm:P82a_begin_of_the_begin rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1850-01-01</crm:P82a_begin_of_the_begin>
+                <crm:P82b_end_of_the_end rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1875-12-31</crm:P82b_end_of_the_end>
+              </crm:E52_Time-Span>
+            </crm:P4_has_time-span>
+          </crm:E4_Period>
+        </crm:P10_falls_within>
+      </crm:E12_Production>
+    </crm:P108i_was_produced_by>
+    <crm:P39i_was_measured_by>
+      <crm:E16_Measurement rdf:about="http://www.lynx.com/resource/artwork/d29/measurement">
+        <crm:P40_observed_dimension>
+          <crm:E54_Dimension rdf:about="http://www.lynx.com/resource/artwork/d29/dimension/height">
+            <rdfs:label>8</rdfs:label>
+            <crm:P2_has_type>
+              <crm:E55_Type rdf:about="http://www.lynx.com/resource/artwork/dimension/height"/>
+            </crm:P2_has_type>
+            <crm:P90_has_value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8</crm:P90_has_value>
+            <crm:P91_has_unit>
+              <crm:E58_Measurement_Unit rdf:about="http://www.lynx.com/resource/unit/cm">
+                <rdfs:label>cm</rdfs:label>
+              </crm:E58_Measurement_Unit>
+            </crm:P91_has_unit>
+          </crm:E54_Dimension>
+        </crm:P40_observed_dimension>
+        <crm:P40_observed_dimension>
+          <crm:E54_Dimension rdf:about="http://www.lynx.com/resource/artwork/d29/dimension/length">
+            <rdfs:label>23</rdfs:label>
+            <crm:P2_has_type>
+              <crm:E55_Type rdf:about="http://www.lynx.com/resource/artwork/dimension/length"/>
+            </crm:P2_has_type>
+            <crm:P90_has_value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">23</crm:P90_has_value>
+            <crm:P91_has_unit rdf:resource="http://www.lynx.com/resource/unit/cm"/>
+          </crm:E54_Dimension>
+        </crm:P40_observed_dimension>
+        <crm:P40_observed_dimension>
+          <crm:E54_Dimension rdf:about="http://www.lynx.com/resource/artwork/d29/dimension/height-with-frame">
+            <rdfs:label>21</rdfs:label>
+            <crm:P2_has_type>
+              <crm:E55_Type rdf:about="http://www.lynx.com/resource/artwork/dimension/height-with-frame"/>
+            </crm:P2_has_type>
+            <crm:P90_has_value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21</crm:P90_has_value>
+            <crm:P91_has_unit rdf:resource="http://www.lynx.com/resource/unit/cm"/>
+          </crm:E54_Dimension>
+        </crm:P40_observed_dimension>
+        <crm:P40_observed_dimension>
+          <crm:E54_Dimension rdf:about="http://www.lynx.com/resource/artwork/d29/dimension/length-with-frame">
+            <rdfs:label>35,5</rdfs:label>
+            <crm:P2_has_type>
+              <crm:E55_Type rdf:about="http://www.lynx.com/resource/artwork/dimension/length-with-frame"/>
+            </crm:P2_has_type>
+            <crm:P90_has_value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35.5</crm:P90_has_value>
+            <crm:P91_has_unit rdf:resource="http://www.lynx.com/resource/unit/cm"/>
+          </crm:E54_Dimension>
+        </crm:P40_observed_dimension>
+      </crm:E16_Measurement>
+    </crm:P39i_was_measured_by>
+    <crm:P53_has_former_or_current_location>
+      <crm:E53_Place rdf:about="http://www.lynx.com/resource/location/Lato%20finestra">
+        <rdfs:label>Lato finestra</rdfs:label>
+        <crm:P2_has_type>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/collocation"/>
+        </crm:P2_has_type>
+      </crm:E53_Place>
+    </crm:P53_has_former_or_current_location>
+    <crm:P53_has_former_or_current_location>
+      <crm:E53_Place rdf:about="http://www.lynx.com/resource/location/rack/2">
+        <rdfs:label>2</rdfs:label>
+        <crm:P2_has_type>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/rack-or-shelf"/>
+        </crm:P2_has_type>
+      </crm:E53_Place>
+    </crm:P53_has_former_or_current_location>
+    <crm:P129i_is_subject_of>
+      <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/artwork/d29/description/inscriptions">
+        <rdfs:label>Firmato: Gio[vanni] Fattori; nota manoscritta "il quadretto di Giovanni Fattori appartenne alla mia collezione che vendetti alla vendita Battistelli Roma il 19 aprile 1929 Pasquale Addeo (?)" sul retro</rdfs:label>
+        <crm:P2_has_type>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/inscriptions"/>
+        </crm:P2_has_type>
+      </crm:E33_Linguistic_Object>
+    </crm:P129i_is_subject_of>
+    <crm:P129i_is_subject_of>
+      <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/artwork/d29/description/exhibition">
+        <rdfs:label>Sala affrescata permanente</rdfs:label>
+        <crm:P2_has_type>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/exhibition"/>
+        </crm:P2_has_type>
+      </crm:E33_Linguistic_Object>
+    </crm:P129i_is_subject_of>
+    <crm:P138i_has_representation>
+      <crm:E36_Visual_Item rdf:about="http://www.lynx.com/resource/artwork/d29/image/d29-dett.JPG">
+        <rdfs:label>d29-dett.JPG</rdfs:label>
+        <pico:preview>
+          <rs:EX_File rdf:about="http://www.researchspace.org/resource/EX_File/d29-dett.JPG">
+            <rs:PX_has_file_name>d29-dett.JPG</rs:PX_has_file_name>
+          </rs:EX_File>
+        </pico:preview>
+      </crm:E36_Visual_Item>
+    </crm:P138i_has_representation>
+    <crm:P138i_has_representation>
+      <crm:E36_Visual_Item rdf:about="http://www.lynx.com/resource/artwork/d29/image/d29-firma.JPG">
+        <rdfs:label>d29-firma.JPG</rdfs:label>
+        <pico:preview>
+          <rs:EX_File rdf:about="http://www.researchspace.org/resource/EX_File/d29-firma.JPG">
+            <rs:PX_has_file_name>d29-firma.JPG</rs:PX_has_file_name>
+          </rs:EX_File>
+        </pico:preview>
+      </crm:E36_Visual_Item>
+    </crm:P138i_has_representation>
+    <crm:P138i_has_representation>
+      <crm:E36_Visual_Item rdf:about="http://www.lynx.com/resource/artwork/d29/image/d29-fronte.JPG">
+        <rdfs:label>d29-fronte.JPG</rdfs:label>
+        <pico:preview>
+          <rs:EX_File rdf:about="http://www.researchspace.org/resource/EX_File/d29-fronte.JPG">
+            <rs:PX_has_file_name>d29-fronte.JPG</rs:PX_has_file_name>
+          </rs:EX_File>
+        </pico:preview>
+      </crm:E36_Visual_Item>
+    </crm:P138i_has_representation>
+    <crm:P138i_has_representation>
+      <crm:E36_Visual_Item rdf:about="http://www.lynx.com/resource/artwork/d29/image/d29-nota%20manoscritta.JPG">
+        <rdfs:label>d29-nota manoscritta.JPG</rdfs:label>
+        <pico:preview>
+          <rs:EX_File rdf:about="http://www.researchspace.org/resource/EX_File/d29-nota%20manoscritta.JPG">
+            <rs:PX_has_file_name>d29-nota manoscritta.JPG</rs:PX_has_file_name>
+          </rs:EX_File>
+        </pico:preview>
+      </crm:E36_Visual_Item>
+    </crm:P138i_has_representation>
+    <crm:P138i_has_representation>
+      <crm:E36_Visual_Item rdf:about="http://www.lynx.com/resource/artwork/d29/image/d29-retro.JPG">
+        <rdfs:label>d29-retro.JPG</rdfs:label>
+        <pico:preview>
+          <rs:EX_File rdf:about="http://www.researchspace.org/resource/EX_File/d29-retro.JPG">
+            <rs:PX_has_file_name>d29-retro.JPG</rs:PX_has_file_name>
+          </rs:EX_File>
+        </pico:preview>
+      </crm:E36_Visual_Item>
+    </crm:P138i_has_representation>
+    <crm:P138i_has_representation>
+      <crm:E36_Visual_Item rdf:about="http://www.lynx.com/resource/artwork/d29/image/d29_.JPG">
+        <rdfs:label>d29_.JPG</rdfs:label>
+        <pico:preview>
+          <rs:EX_File rdf:about="http://www.researchspace.org/resource/EX_File/d29_.JPG">
+            <rs:PX_has_file_name>d29_.JPG</rs:PX_has_file_name>
+          </rs:EX_File>
+        </pico:preview>
+      </crm:E36_Visual_Item>
+    </crm:P138i_has_representation>
+  </crm:E22_Human-Made_Object>
+  <crm:E22_Human-Made_Object rdf:about="http://www.lynx.com/resource/artwork/b48">
+    <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/artwork"/>
+    <crm:P1_is_identified_by>
+      <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/artwork/b48/identifier/b48">
+        <rdfs:label>b48</rdfs:label>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/artwork/identifier/inventory-number"/>
+      </crm:E42_Identifier>
+    </crm:P1_is_identified_by>
+    <crm:P1_is_identified_by>
+      <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/artwork/b48/identifier/325554">
+        <rdfs:label>325554</rdfs:label>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/artwork/identifier/oa-number"/>
+      </crm:E42_Identifier>
+    </crm:P1_is_identified_by>
+    <crm:P1_is_identified_by>
+      <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/artwork/b48/identifier/a">
+        <rdfs:label>a</rdfs:label>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/artwork/identifier/list"/>
+      </crm:E42_Identifier>
+    </crm:P1_is_identified_by>
+    <crm:P1_is_identified_by>
+      <crm:E33_E41_Linguistic_Appellation rdf:about="http://www.lynx.com/resource/artwork/b48/title">
+        <skos:prefLabel>Marina a Terracina/Paesaggio lacustre</skos:prefLabel>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/title"/>
+      </crm:E33_E41_Linguistic_Appellation>
+    </crm:P1_is_identified_by>
+    <crm:P108i_was_produced_by>
+      <crm:E12_Production rdf:about="http://www.lynx.com/resource/artwork/b48/production">
+        <crm:P14_carried_out_by>
+          <crm:E21_Person rdf:about="http://www.lynx.com/resource/person/9b92afe4cc73"/>
+        </crm:P14_carried_out_by>
+        <crm:P32_used_general_technique rdf:resource="http://www.lynx.com/resource/technique/Olio%20su%20tavola"/>
+        <crm:P10_falls_within>
+          <crm:E4_Period rdf:about="http://www.lynx.com/resource/period/1912">
+            <rdfs:label>1912</rdfs:label>
+            <crm:P4_has_time-span>
+              <crm:E52_Time-Span rdf:about="http://www.lynx.com/resource/period/1912/time-span">
+                <rdfs:label>1912</rdfs:label>
+                <crm:P82a_begin_of_the_begin rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1912-01-01</crm:P82a_begin_of_the_begin>
+                <crm:P82b_end_of_the_end rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1912-12-31</crm:P82b_end_of_the_end>
+              </crm:E52_Time-Span>
+            </crm:P4_has_time-span>
+          </crm:E4_Period>
+        </crm:P10_falls_within>
+      </crm:E12_Production>
+    </crm:P108i_was_produced_by>
+    <crm:P39i_was_measured_by>
+      <crm:E16_Measurement rdf:about="http://www.lynx.com/resource/artwork/b48/measurement">
+        <crm:P40_observed_dimension>
+          <crm:E54_Dimension rdf:about="http://www.lynx.com/resource/artwork/b48/dimension/height">
+            <rdfs:label>32</rdfs:label>
+            <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/artwork/dimension/height"/>
+            <crm:P90_has_value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</crm:P90_has_value>
+            <crm:P91_has_unit rdf:resource="http://www.lynx.com/resource/unit/cm"/>
+          </crm:E54_Dimension>
+        </crm:P40_observed_dimension>
+        <crm:P40_observed_dimension>
+          <crm:E54_Dimension rdf:about="http://www.lynx.com/resource/artwork/b48/dimension/length">
+            <rdfs:label>41,5</rdfs:label>
+            <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/artwork/dimension/length"/>
+            <crm:P90_has_value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">41.5</crm:P90_has_value>
+            <crm:P91_has_unit rdf:resource="http://www.lynx.com/resource/unit/cm"/>
+          </crm:E54_Dimension>
+        </crm:P40_observed_dimension>
+        <crm:P40_observed_dimension>
+          <crm:E54_Dimension rdf:about="http://www.lynx.com/resource/artwork/b48/dimension/height-with-frame">
+            <rdfs:label>40,5</rdfs:label>
+            <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/artwork/dimension/height-with-frame"/>
+            <crm:P90_has_value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.5</crm:P90_has_value>
+            <crm:P91_has_unit rdf:resource="http://www.lynx.com/resource/unit/cm"/>
+          </crm:E54_Dimension>
+        </crm:P40_observed_dimension>
+        <crm:P40_observed_dimension>
+          <crm:E54_Dimension rdf:about="http://www.lynx.com/resource/artwork/b48/dimension/length-with-frame">
+            <rdfs:label>49,5</rdfs:label>
+            <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/artwork/dimension/length-with-frame"/>
+            <crm:P90_has_value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">49.5</crm:P90_has_value>
+            <crm:P91_has_unit rdf:resource="http://www.lynx.com/resource/unit/cm"/>
+          </crm:E54_Dimension>
+        </crm:P40_observed_dimension>
+      </crm:E16_Measurement>
+    </crm:P39i_was_measured_by>
+    <crm:P53_has_former_or_current_location>
+      <crm:E53_Place rdf:about="http://www.lynx.com/resource/location/Lato%20interno">
+        <rdfs:label>Lato interno</rdfs:label>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/collocation"/>
+      </crm:E53_Place>
+    </crm:P53_has_former_or_current_location>
+    <crm:P53_has_former_or_current_location>
+      <crm:E53_Place rdf:about="http://www.lynx.com/resource/location/rack/23">
+        <rdfs:label>23</rdfs:label>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/rack-or-shelf"/>
+      </crm:E53_Place>
+    </crm:P53_has_former_or_current_location>
+    <crm:P129i_is_subject_of>
+      <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/artwork/b48/description/inscriptions">
+        <rdfs:label>Firmato: G[iulio] A[ristide] Sartorio Terracina 1912</rdfs:label>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/inscriptions"/>
+      </crm:E33_Linguistic_Object>
+    </crm:P129i_is_subject_of>
+    <crm:P129i_is_subject_of>
+      <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/artwork/b48/description/exhibition">
+        <rdfs:label>Selezionato per mostra 2026</rdfs:label>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/exhibition"/>
+      </crm:E33_Linguistic_Object>
+    </crm:P129i_is_subject_of>
+  </crm:E22_Human-Made_Object>
+</rdf:RDF>
