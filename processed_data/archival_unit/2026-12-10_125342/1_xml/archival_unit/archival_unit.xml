@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<archive><unit>
+    <Segnatura>B/8</Segnatura>
+    <Descrizione>La scatola di cartone contiene 19 bb. su 20. La busta n. 13 risulta mancante</Descrizione>
+    <Vecchia_segnatura>13.1.1-20, genovesi</Vecchia_segnatura>
+    <Cronologia>1860-1922</Cronologia>
+    <Numero_componenti>2</Numero_componenti>
+    <component index="5">
+      <Numero_ordine>7</Numero_ordine>
+      <Segnatura_sottounita>Scaffale 13, Scatola 1, Numero 7</Segnatura_sottounita>
+      <Cartiera code="s-lorenzo">S. Lorenzo</Cartiera>
+      <Dati_campione>Brasile bianca fabbricata il 1860 a S. Lorenzo che si tenevano in affitto. Fatta colle pile e la pila asfiorato</Dati_campione>
+      <Filigrana>"SELLO FIXO" |
+"DECRETO N° 681 DE 10 DE JULHO DE 1850 - IMPERIO DO BRASIL", scritto circolarmente intorno allo stemma dell'Impero brasiliano |
+Sottostante è presente l'anno 1860
+Contromarca in corsivo: "MA"</Filigrana>
+      <Note>Contiene anche 1 foglio con misure "per la tagliatura di questa carta" e altre 2 tipologie di campioni filigranati a filo: Britannia (raffigurazione iconica della Gran Bretagna) con contromarca "FINE | JAMES SPICER &amp; SONS | 1887"; tre lune, ovvero tre mezze lune di grandezza decrescente.
+[Africa, Medio Oriente]</Note>
+    </component>
+    <component index="6">
+      <Numero_ordine>12</Numero_ordine>
+      <Segnatura_sottounita>Scaffale 13, Scatola 1, Numero 12</Segnatura_sottounita>
+      <Cartiera code="al-masso">Al Masso</Cartiera>
+      <Dati_campione>Campioni cerulei, 1° sorte, rigati a 33 raffilati</Dati_campione>
+      <Filigrana>Stemma coronato con leone rampante su tre stelle con marca sottostante "ENRICO MAGNANI" e sulla carta a fianco contromarca "AL MASSO"</Filigrana>
+      <Note>Contiene anche bifogli vergati bianchi filigranati a filo: su una carta, stemma con leone rampante su tre stelle e marca sottostante "E.co MAGNANI"; sulla carta a fianco contromarca "S. LORENZO".</Note>
+    </component>
+  </unit>
+<unit>
+    <Segnatura>D/119</Segnatura>
+    <Descrizione>Cartellina di cartone denominata "Campioni delle commissioni n° 103". Contiene 1 busta e 62 cc. rilegate attraverso due graffette metalliche e disposte in ordine cronologico decrescente</Descrizione>
+    <Cronologia>1911-1919</Cronologia>
+    <Numero_componenti>1</Numero_componenti>
+    <component index="5">
+      <Numero_ordine>63</Numero_ordine>
+      <Cartiera code="s-frediano">S. Frediano</Cartiera>
+      <Dati_campione>Campione n° 102
+Commissione n° 478
+Ordinativo n° 732 S. Frediano
+17 febbraio 1913
+Tipo del Rag. Cassini fabbricati dalla Cartiera di Toscolano
+Spessore 0,30
+Timbro "Niso Buja"
+[Ditta Cassini-Salvotti, Brescia; Niso Buja, Milano]</Dati_campione>
+      <Filigrana>Cartoncino animato: sul verso disegni di alcune carte da gioco.</Filigrana>
+      <Note>Commissione di Cartonetti fine B andante (Registro Commissioni E/113)</Note>
+    </component>
+  </unit>
+</archive>

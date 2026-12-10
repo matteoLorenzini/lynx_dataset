@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<places>
+  <place id="marburg" lang="en">
+    <name>Marburg</name>
+  </place>
+  <place id="italy" lang="en">
+    <name>Italy</name>
+  </place>
+  <place id="bonn" lang="en">
+    <name>Bonn</name>
+  </place>
+  <place id="bochum" lang="en">
+    <name>Bochum</name>
+  </place>
+  <place id="tiberius-s-villa-in-sperlonga" lang="en">
+    <name>Tiberius's Villa in Sperlonga</name>
+  </place>
+  <place id="rome" lang="en">
+    <name>Rome</name>
+  </place>
+  <place id="baiae" lang="en">
+    <name>Baiae</name>
+  </place>
+  <place id="graz-austria" lang="en">
+    <name>Graz</name>
+  </place>
+  <place id="livorno" lang="it">
+    <name>Livorno</name>
+  </place>
+  <place id="firenze" lang="it">
+    <name>Firenze</name>
+  </place>
+  <place id="roma" lang="it">
+    <name>Roma</name>
+  </place>
+  <place id="monaco-di-baviera" lang="it">
+    <name>Monaco di Baviera</name>
+  </place>
+  <place id="horti-galataea-di-sartorio" lang="it">
+    <name>Horti Galataea di Sartorio</name>
+  </place>
+</places>

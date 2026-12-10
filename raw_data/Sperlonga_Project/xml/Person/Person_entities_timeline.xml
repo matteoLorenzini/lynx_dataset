@@ -121,16 +121,6 @@
         <date_label>1983</date_label>
         <source_text>On these themes, he published "Odysseus: Archäologie des europäischen Mythos" (1982: https://archive.org/details/laokoonunddiegru0000andr/page/n5/mode/2up ; Italian trans. "L’immagine di Ulisse", Einaudi 1983, trans. Giorgio Bejor), illustrating the mythic-cultural meaning of the Sperlonga group, and "Laokoon und die Gründung Roms" (1988; Italian trans. "Laocoonte e la fondazione di Roma", Il Saggiatore 1989).</source_text>
       </entry>
-      <entry id="406ea580e827" category="role" source_field="BIOGRAPHY">
-        <type id="professor">Professor</type>
-        <label>Professor at German Archaeological Institute, Rome</label>
-        <begin>1984-01-01</begin>
-        <end>1995-12-31</end>
-        <date_label>1984–1995</date_label>
-        <place id="rome">Rome</place>
-        <organization id="german-archaeological-institute">German Archaeological Institute</organization>
-        <source_text>This work absorbed him during his tenure as professor at Bochum (1965-1977) and Marburg (from 1978), until his appointment as Director of the German Archaeological Institute in Rome in 1984 (until 1995).</source_text>
-      </entry>
       <entry id="c0079acabdfe" category="role" source_field="ROLE">
         <type id="director">Director</type>
         <label>Director at German Archaeological Institute, Rome</label>
@@ -140,6 +130,16 @@
         <place id="rome">Rome</place>
         <organization id="german-archaeological-institute">German Archaeological Institute</organization>
         <source_text>Archeologist, professor at Bochum (1965-1977) and Marburg (1978-1985), and then Director of the German Archaeological Institute in Rome (1984-1995).</source_text>
+      </entry>
+      <entry id="406ea580e827" category="role" source_field="BIOGRAPHY">
+        <type id="professor">Professor</type>
+        <label>Professor at German Archaeological Institute, Rome</label>
+        <begin>1984-01-01</begin>
+        <end>1995-12-31</end>
+        <date_label>1984–1995</date_label>
+        <place id="rome">Rome</place>
+        <organization id="german-archaeological-institute">German Archaeological Institute</organization>
+        <source_text>This work absorbed him during his tenure as professor at Bochum (1965-1977) and Marburg (from 1978), until his appointment as Director of the German Archaeological Institute in Rome in 1984 (until 1995).</source_text>
       </entry>
       <entry id="b648a5fcd724" category="work" source_field="BIOGRAPHY">
         <type id="publication">Publication</type>

@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:lynx="http://www.lynx.com/resource/"
+    xmlns:crm="http://www.cidoc-crm.org/cidoc-crm/">
+  <crm:E12_Production rdf:about="http://www.lynx.com/resource/archival-unit/2/production">
+    <crm:P4_has_time-span>
+      <crm:E52_Time-Span rdf:about="http://www.lynx.com/resource/archival-unit/2/production/time-span">
+        <rdfs:label>1911-1919</rdfs:label>
+        <crm:P82a_begin_of_the_begin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1911-01-01T00:00:00</crm:P82a_begin_of_the_begin>
+        <crm:P82b_end_of_the_end rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1919-12-31T23:59:59</crm:P82b_end_of_the_end>
+      </crm:E52_Time-Span>
+    </crm:P4_has_time-span>
+  </crm:E12_Production>
+  <crm:E22_Human-Made_Object rdf:about="http://www.lynx.com/resource/archival-component/1">
+    <rdfs:label>B/8 n. 7</rdfs:label>
+    <crm:P2_has_type>
+      <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-component">
+        <rdfs:label>componente</rdfs:label>
+      </crm:E55_Type>
+    </crm:P2_has_type>
+    <crm:P2_has_type>
+      <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/component-type/sample">
+        <rdfs:label>campione</rdfs:label>
+      </crm:E55_Type>
+    </crm:P2_has_type>
+    <crm:P46i_forms_part_of>
+      <crm:E78_Curated_Holding rdf:about="http://www.lynx.com/resource/archival-unit/1">
+        <rdfs:label>B/8</rdfs:label>
+        <crm:P2_has_type>
+          <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit">
+            <rdfs:label>unità archivistica</rdfs:label>
+          </crm:E55_Type>
+        </crm:P2_has_type>
+        <crm:P50_has_current_keeper>
+          <crm:E39_Actor rdf:about="http://www.lynx.com/resource/actor/archivio-storico-magnani">
+            <rdfs:label>Archivio Storico Magnani</rdfs:label>
+          </crm:E39_Actor>
+        </crm:P50_has_current_keeper>
+        <crm:P1_is_identified_by>
+          <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/archival-unit/1/identifier/new-signature">
+            <rdfs:label>B/8</rdfs:label>
+            <crm:P190_has_symbolic_content>B/8</crm:P190_has_symbolic_content>
+            <crm:P2_has_type>
+              <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/identifier/new-signature">
+                <rdfs:label>nuova segnatura</rdfs:label>
+              </crm:E55_Type>
+            </crm:P2_has_type>
+          </crm:E42_Identifier>
+        </crm:P1_is_identified_by>
+        <crm:P1_is_identified_by>
+          <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/archival-unit/1/identifier/old-signature">
+            <rdfs:label>13.1.1-20, genovesi</rdfs:label>
+            <crm:P190_has_symbolic_content>13.1.1-20, genovesi</crm:P190_has_symbolic_content>
+            <crm:P2_has_type>
+              <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/identifier/old-signature">
+                <rdfs:label>vecchia segnatura</rdfs:label>
+              </crm:E55_Type>
+            </crm:P2_has_type>
+          </crm:E42_Identifier>
+        </crm:P1_is_identified_by>
+        <crm:P128_carries>
+          <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-unit/1/level">
+            <crm:P2_has_type>
+              <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/level/unit">
+                <rdfs:label>unità archivistica</rdfs:label>
+              </crm:E55_Type>
+            </crm:P2_has_type>
+          </crm:E33_Linguistic_Object>
+        </crm:P128_carries>
+        <crm:P129i_is_subject_of>
+          <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-unit/1/description/physical">
+            <crm:P190_has_symbolic_content>La scatola di cartone contiene 19 bb. su 20. La busta n. 13 risulta mancante</crm:P190_has_symbolic_content>
+            <crm:P2_has_type>
+              <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/description/physical">
+                <rdfs:label>descrizione fisica</rdfs:label>
+              </crm:E55_Type>
+            </crm:P2_has_type>
+          </crm:E33_Linguistic_Object>
+        </crm:P129i_is_subject_of>
+        <crm:P108i_was_produced_by>
+          <crm:E12_Production rdf:about="http://www.lynx.com/resource/archival-unit/1/production">
+            <crm:P4_has_time-span>
+              <crm:E52_Time-Span rdf:about="http://www.lynx.com/resource/archival-unit/1/production/time-span">
+                <rdfs:label>1860-1922</rdfs:label>
+                <crm:P82a_begin_of_the_begin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1860-01-01T00:00:00</crm:P82a_begin_of_the_begin>
+                <crm:P82b_end_of_the_end rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1922-12-31T23:59:59</crm:P82b_end_of_the_end>
+              </crm:E52_Time-Span>
+            </crm:P4_has_time-span>
+          </crm:E12_Production>
+        </crm:P108i_was_produced_by>
+        <crm:P57_has_number_of_parts rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</crm:P57_has_number_of_parts>
+        <crm:P46_is_composed_of rdf:resource="http://www.lynx.com/resource/archival-component/1"/>
+        <crm:P46_is_composed_of>
+          <crm:E22_Human-Made_Object rdf:about="http://www.lynx.com/resource/archival-component/2">
+            <rdfs:label>B/8 n. 12</rdfs:label>
+            <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-component"/>
+            <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/component-type/sample"/>
+            <crm:P46i_forms_part_of rdf:resource="http://www.lynx.com/resource/archival-unit/1"/>
+            <crm:P1_is_identified_by>
+              <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/archival-component/2/identifier/order-number">
+                <rdfs:label>12</rdfs:label>
+                <crm:P190_has_symbolic_content>12</crm:P190_has_symbolic_content>
+                <crm:P2_has_type>
+                  <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/identifier/order-number">
+                    <rdfs:label>numero d'ordine</rdfs:label>
+                  </crm:E55_Type>
+                </crm:P2_has_type>
+              </crm:E42_Identifier>
+            </crm:P1_is_identified_by>
+            <crm:P1_is_identified_by>
+              <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/archival-component/2/identifier/subunit-signature">
+                <rdfs:label>Scaffale 13, Scatola 1, Numero 12</rdfs:label>
+                <crm:P190_has_symbolic_content>Scaffale 13, Scatola 1, Numero 12</crm:P190_has_symbolic_content>
+                <crm:P2_has_type>
+                  <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/identifier/subunit-signature">
+                    <rdfs:label>segnatura sottounità</rdfs:label>
+                  </crm:E55_Type>
+                </crm:P2_has_type>
+              </crm:E42_Identifier>
+            </crm:P1_is_identified_by>
+            <crm:P108i_was_produced_by>
+              <crm:E12_Production rdf:about="http://www.lynx.com/resource/archival-component/2/production">
+                <crm:P7_took_place_at>
+                  <crm:E53_Place rdf:about="http://www.lynx.com/resource/paper-mill/al-masso">
+                    <rdfs:label>Al Masso</rdfs:label>
+                    <crm:P2_has_type>
+                      <crm:E55_Type rdf:about="http://www.lynx.com/resource/paper-mill">
+                        <rdfs:label>cartiera</rdfs:label>
+                      </crm:E55_Type>
+                    </crm:P2_has_type>
+                  </crm:E53_Place>
+                </crm:P7_took_place_at>
+              </crm:E12_Production>
+            </crm:P108i_was_produced_by>
+            <crm:P129i_is_subject_of>
+              <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-component/2/description/sample-data">
+                <crm:P190_has_symbolic_content>Campioni cerulei, 1° sorte, rigati a 33 raffilati</crm:P190_has_symbolic_content>
+                <crm:P2_has_type>
+                  <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/description/sample-data">
+                    <rdfs:label>dati campione</rdfs:label>
+                  </crm:E55_Type>
+                </crm:P2_has_type>
+              </crm:E33_Linguistic_Object>
+            </crm:P129i_is_subject_of>
+            <crm:P129i_is_subject_of>
+              <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-component/2/description/watermark">
+                <crm:P190_has_symbolic_content>Stemma coronato con leone rampante su tre stelle con marca sottostante "ENRICO MAGNANI" e sulla carta a fianco contromarca "AL MASSO"</crm:P190_has_symbolic_content>
+                <crm:P2_has_type>
+                  <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/description/watermark">
+                    <rdfs:label>descrizione - motivo filigrana</rdfs:label>
+                  </crm:E55_Type>
+                </crm:P2_has_type>
+              </crm:E33_Linguistic_Object>
+            </crm:P129i_is_subject_of>
+            <crm:P129i_is_subject_of>
+              <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-component/2/description/note">
+                <crm:P190_has_symbolic_content>Contiene anche bifogli vergati bianchi filigranati a filo: su una carta, stemma con leone rampante su tre stelle e marca sottostante "E.co MAGNANI"; sulla carta a fianco contromarca "S. LORENZO".</crm:P190_has_symbolic_content>
+                <crm:P2_has_type>
+                  <crm:E55_Type rdf:about="http://www.lynx.com/resource/archival-unit/description/note">
+                    <rdfs:label>note</rdfs:label>
+                  </crm:E55_Type>
+                </crm:P2_has_type>
+              </crm:E33_Linguistic_Object>
+            </crm:P129i_is_subject_of>
+          </crm:E22_Human-Made_Object>
+        </crm:P46_is_composed_of>
+      </crm:E78_Curated_Holding>
+    </crm:P46i_forms_part_of>
+    <crm:P1_is_identified_by>
+      <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/archival-component/1/identifier/order-number">
+        <rdfs:label>7</rdfs:label>
+        <crm:P190_has_symbolic_content>7</crm:P190_has_symbolic_content>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/identifier/order-number"/>
+      </crm:E42_Identifier>
+    </crm:P1_is_identified_by>
+    <crm:P1_is_identified_by>
+      <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/archival-component/1/identifier/subunit-signature">
+        <rdfs:label>Scaffale 13, Scatola 1, Numero 7</rdfs:label>
+        <crm:P190_has_symbolic_content>Scaffale 13, Scatola 1, Numero 7</crm:P190_has_symbolic_content>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/identifier/subunit-signature"/>
+      </crm:E42_Identifier>
+    </crm:P1_is_identified_by>
+    <crm:P108i_was_produced_by>
+      <crm:E12_Production rdf:about="http://www.lynx.com/resource/archival-component/1/production">
+        <crm:P7_took_place_at>
+          <crm:E53_Place rdf:about="http://www.lynx.com/resource/paper-mill/s-lorenzo">
+            <rdfs:label>S. Lorenzo</rdfs:label>
+            <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/paper-mill"/>
+          </crm:E53_Place>
+        </crm:P7_took_place_at>
+      </crm:E12_Production>
+    </crm:P108i_was_produced_by>
+    <crm:P129i_is_subject_of>
+      <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-component/1/description/sample-data">
+        <crm:P190_has_symbolic_content>Brasile bianca fabbricata il 1860 a S. Lorenzo che si tenevano in affitto. Fatta colle pile e la pila asfiorato</crm:P190_has_symbolic_content>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/description/sample-data"/>
+      </crm:E33_Linguistic_Object>
+    </crm:P129i_is_subject_of>
+    <crm:P129i_is_subject_of>
+      <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-component/1/description/watermark">
+        <crm:P190_has_symbolic_content>"SELLO FIXO" |
+"DECRETO N° 681 DE 10 DE JULHO DE 1850 - IMPERIO DO BRASIL", scritto circolarmente intorno allo stemma dell'Impero brasiliano |
+Sottostante è presente l'anno 1860
+Contromarca in corsivo: "MA"</crm:P190_has_symbolic_content>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/description/watermark"/>
+      </crm:E33_Linguistic_Object>
+    </crm:P129i_is_subject_of>
+    <crm:P129i_is_subject_of>
+      <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-component/1/description/note">
+        <crm:P190_has_symbolic_content>Contiene anche 1 foglio con misure "per la tagliatura di questa carta" e altre 2 tipologie di campioni filigranati a filo: Britannia (raffigurazione iconica della Gran Bretagna) con contromarca "FINE | JAMES SPICER &amp; SONS | 1887"; tre lune, ovvero tre mezze lune di grandezza decrescente.
+[Africa, Medio Oriente]</crm:P190_has_symbolic_content>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/description/note"/>
+      </crm:E33_Linguistic_Object>
+    </crm:P129i_is_subject_of>
+  </crm:E22_Human-Made_Object>
+  <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/archival-unit/2/identifier/new-signature">
+    <rdfs:label>D/119</rdfs:label>
+    <crm:P190_has_symbolic_content>D/119</crm:P190_has_symbolic_content>
+    <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/identifier/new-signature"/>
+  </crm:E42_Identifier>
+  <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-component/3/description/watermark">
+    <crm:P190_has_symbolic_content>Cartoncino animato: sul verso disegni di alcune carte da gioco.</crm:P190_has_symbolic_content>
+    <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/description/watermark"/>
+  </crm:E33_Linguistic_Object>
+  <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-unit/2/description/physical">
+    <crm:P190_has_symbolic_content>Cartellina di cartone denominata "Campioni delle commissioni n° 103". Contiene 1 busta e 62 cc. rilegate attraverso due graffette metalliche e disposte in ordine cronologico decrescente</crm:P190_has_symbolic_content>
+    <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/description/physical"/>
+  </crm:E33_Linguistic_Object>
+  <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-unit/2/level">
+    <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/level/unit"/>
+  </crm:E33_Linguistic_Object>
+  <crm:E22_Human-Made_Object rdf:about="http://www.lynx.com/resource/archival-component/3">
+    <rdfs:label>D/119 n. 63</rdfs:label>
+    <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-component"/>
+    <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/component-type/sample"/>
+    <crm:P46i_forms_part_of>
+      <crm:E78_Curated_Holding rdf:about="http://www.lynx.com/resource/archival-unit/2">
+        <rdfs:label>D/119</rdfs:label>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit"/>
+        <crm:P50_has_current_keeper rdf:resource="http://www.lynx.com/resource/actor/archivio-storico-magnani"/>
+        <crm:P1_is_identified_by rdf:resource="http://www.lynx.com/resource/archival-unit/2/identifier/new-signature"/>
+        <crm:P128_carries rdf:resource="http://www.lynx.com/resource/archival-unit/2/level"/>
+        <crm:P129i_is_subject_of rdf:resource="http://www.lynx.com/resource/archival-unit/2/description/physical"/>
+        <crm:P108i_was_produced_by rdf:resource="http://www.lynx.com/resource/archival-unit/2/production"/>
+        <crm:P57_has_number_of_parts rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</crm:P57_has_number_of_parts>
+        <crm:P46_is_composed_of rdf:resource="http://www.lynx.com/resource/archival-component/3"/>
+      </crm:E78_Curated_Holding>
+    </crm:P46i_forms_part_of>
+    <crm:P1_is_identified_by>
+      <crm:E42_Identifier rdf:about="http://www.lynx.com/resource/archival-component/3/identifier/order-number">
+        <rdfs:label>63</rdfs:label>
+        <crm:P190_has_symbolic_content>63</crm:P190_has_symbolic_content>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/identifier/order-number"/>
+      </crm:E42_Identifier>
+    </crm:P1_is_identified_by>
+    <crm:P108i_was_produced_by>
+      <crm:E12_Production rdf:about="http://www.lynx.com/resource/archival-component/3/production">
+        <crm:P7_took_place_at>
+          <crm:E53_Place rdf:about="http://www.lynx.com/resource/paper-mill/s-frediano">
+            <rdfs:label>S. Frediano</rdfs:label>
+            <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/paper-mill"/>
+          </crm:E53_Place>
+        </crm:P7_took_place_at>
+      </crm:E12_Production>
+    </crm:P108i_was_produced_by>
+    <crm:P129i_is_subject_of>
+      <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-component/3/description/sample-data">
+        <crm:P190_has_symbolic_content>Campione n° 102
+Commissione n° 478
+Ordinativo n° 732 S. Frediano
+17 febbraio 1913
+Tipo del Rag. Cassini fabbricati dalla Cartiera di Toscolano
+Spessore 0,30
+Timbro "Niso Buja"
+[Ditta Cassini-Salvotti, Brescia; Niso Buja, Milano]</crm:P190_has_symbolic_content>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/description/sample-data"/>
+      </crm:E33_Linguistic_Object>
+    </crm:P129i_is_subject_of>
+    <crm:P129i_is_subject_of rdf:resource="http://www.lynx.com/resource/archival-component/3/description/watermark"/>
+    <crm:P129i_is_subject_of>
+      <crm:E33_Linguistic_Object rdf:about="http://www.lynx.com/resource/archival-component/3/description/note">
+        <crm:P190_has_symbolic_content>Commissione di Cartonetti fine B andante (Registro Commissioni E/113)</crm:P190_has_symbolic_content>
+        <crm:P2_has_type rdf:resource="http://www.lynx.com/resource/archival-unit/description/note"/>
+      </crm:E33_Linguistic_Object>
+    </crm:P129i_is_subject_of>
+  </crm:E22_Human-Made_Object>
+</rdf:RDF>

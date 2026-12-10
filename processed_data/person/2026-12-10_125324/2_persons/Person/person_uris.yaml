@@ -1,0 +1,9 @@
+# Unique_ID of every person of the person dataset, by normalized name (written by lynx run person).
+# Other datasets use it to link their persons (e.g. the artwork authors) to person/{Unique_ID}.
+
+bernard-andreae: '1000'
+ernst-langlotz: '101c14dcb2f2'
+friedrich-matz: '88156b803a97'
+giovanni-fattori: 'b6fba18eeb63'
+giulio-aristide-sartorio: '9b92afe4cc73'
+reinhard-herbig: '8bbcf8c04fe0'
