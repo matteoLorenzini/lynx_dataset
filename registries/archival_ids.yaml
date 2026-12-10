@@ -1,0 +1,11 @@
+# Ids of the archival units and of their components (written by lynx run, dataset archival_magnani).
+# They are part of the RDF URIs (archival-unit/{ID}, archival-component/{ID}): do not change or reuse them.
+# Keys: the unit signature (Nuova segnatura) and, for a component, "<signature> | <N° ORDINE>".
+# When a signature is corrected in the workbook, correct the key here too, so the record keeps its id.
+unit:
+  'B/8': 1
+  'D/119': 2
+component:
+  'B/8 | 7': 1
+  'B/8 | 12': 2
+  'D/119 | 63': 3
