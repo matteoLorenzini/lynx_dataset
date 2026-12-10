@@ -12,22 +12,22 @@ http://www.lynx.com/resource/person/1000:
   reason: confermato in person_authorities.yaml
 
 http://www.lynx.com/resource/person/101c14dcb2f2:
-  status: proposed
+  status: approved
   name: Ernst Langlotz
   wikidata: Q1359180
   gnd: '118569546'
   viaf: '51830450'
-  method: llm
+  method: manual
   confidence: 0.95
   reason: Il candidato Q1359180 corrisponde meglio ai dati forniti, poiché si tratta di un storico dell'arte e archeologo tedesco nato nel 1895 e deceduto nel 1978, mentre il calciatore non ha alcuna relazione con la persona del catalogo.
 
 http://www.lynx.com/resource/person/88156b803a97:
-  status: proposed
+  status: approved
   name: Friedrich Matz
   wikidata: Q1461045
   gnd: '118579126'
   viaf: '17239113'
-  method: llm
+  method: manual
   confidence: 0.9
   reason: Il candidato Q1461045 corrisponde meglio ai dati forniti, con la stessa data di nascita e morte (1890-1974) e un ruolo professionale coerente con quello della persona del catalogo.
 
@@ -116,33 +116,33 @@ http://www.lynx.com/resource/place/4:
   method: manual
 
 http://www.lynx.com/resource/place/5:
-  status: proposed
+  status: approved
   name: Marburg
   wikidata: Q3869
   gnd: 4037446-4
   geonames: '6559132'
-  method: llm
+  method: manual
   confidence: 0.9
   reason: La scelta più coerente è Marburgo, che corrisponde meglio al contesto di un luogo geografico principale.
 
 http://www.lynx.com/resource/place/6:
-  status: proposed
+  status: approved
   name: Bonn
   wikidata: Q586
   gnd: 4007666-0
   tgn: '7005090'
   geonames: '3247450'
-  method: llm
+  method: manual
   confidence: 0.9
   reason: La scelta più coerente è Q586 poiché si riferisce a Bonn come città extracircondariale della Germania con coordinate simili.
 
 http://www.lynx.com/resource/place/7:
-  status: proposed
+  status: approved
   name: Bochum
   wikidata: Q2103
   gnd: 4007328-2
   geonames: '3221109'
-  method: llm
+  method: manual
   confidence: 0.95
   reason: La localizzazione geografica e le informazioni principali corrispondono esattamente a Bochum come città della Renania Settentrionale-Vestfalia in Germania.
 
