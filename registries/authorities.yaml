@@ -1,0 +1,204 @@
+# Authority ids of the persons (E21) and places (E53) of the graph, by entity URI (lynx reconcile).
+# status: approved (used in reconciliation.rdf, never changed by a run) | proposed (to review:
+# set it to approved or rejected) | rejected (never reconciled). See src/lynx/reconcile/registry.py.
+
+http://www.lynx.com/resource/person/1000:
+  status: approved
+  name: Bernard Andreae
+  wikidata: Q102913
+  gnd: '117732974'
+  viaf: '273215558'
+  method: person_registry
+  reason: confermato in person_authorities.yaml
+
+http://www.lynx.com/resource/person/101c14dcb2f2:
+  status: proposed
+  name: Ernst Langlotz
+  wikidata: Q1359180
+  gnd: '118569546'
+  viaf: '51830450'
+  method: llm
+  confidence: 0.95
+  reason: Il candidato Q1359180 corrisponde meglio ai dati forniti, poiché si tratta di un storico dell'arte e archeologo tedesco nato nel 1895 e deceduto nel 1978, mentre il calciatore non ha alcuna relazione con la persona del catalogo.
+
+http://www.lynx.com/resource/person/88156b803a97:
+  status: proposed
+  name: Friedrich Matz
+  wikidata: Q1461045
+  gnd: '118579126'
+  viaf: '17239113'
+  method: llm
+  confidence: 0.9
+  reason: Il candidato Q1461045 corrisponde meglio ai dati forniti, con la stessa data di nascita e morte (1890-1974) e un ruolo professionale coerente con quello della persona del catalogo.
+
+http://www.lynx.com/resource/person/8bbcf8c04fe0:
+  status: approved
+  name: Reinhard Herbig
+  wikidata: Q1682894
+  gnd: '118710680'
+  viaf: '111458744'
+  method: person_registry
+  reason: confermato in person_authorities.yaml
+
+http://www.lynx.com/resource/person/9b92afe4cc73:
+  status: approved
+  name: Giulio Aristide Sartorio
+  wikidata: Q1062517
+  gnd: '119536331'
+  viaf: '57427015'
+  ulan: '500016640'
+  method: person_registry
+  reason: confermato in person_authorities.yaml
+
+http://www.lynx.com/resource/person/b6fba18eeb63:
+  status: approved
+  name: Giovanni Fattori
+  wikidata: Q710089
+  gnd: '118686208'
+  viaf: '15045069'
+  ulan: '500023835'
+  method: person_registry
+  reason: confermato in person_authorities.yaml
+
+http://www.lynx.com/resource/place/1:
+  status: approved
+  name: Sperlonga
+  wikidata: Q128217
+  gnd: 4105455-6
+  geonames: '6540532'
+  method: manual
+
+http://www.lynx.com/resource/place/10:
+  status: approved
+  name: Provincia di Livorno
+  wikidata: Q6761
+  gnd: 4114431-4
+  tgn: '7006074'
+  geonames: '6540122'
+  method: graph
+  reason: identificativo già presente nell'RDF
+
+http://www.lynx.com/resource/place/11:
+  status: approved
+  name: Province of Florence
+  wikidata: Q2044
+  gnd: 4017581-9
+  tgn: '7000457'
+  geonames: '6542285'
+  method: graph
+  reason: identificativo già presente nell'RDF
+
+http://www.lynx.com/resource/place/2:
+  status: approved
+  name: Sabaudia
+  wikidata: Q128165
+  geonames: '6541137'
+  method: manual
+
+http://www.lynx.com/resource/place/3:
+  status: approved
+  name: Graz
+  wikidata: Q13298
+  gnd: 4021912-4
+  tgn: '7003097'
+  geonames: '2778058'
+  method: exact
+  confidence: 1.0
+  reason: unico candidato con lo stesso nome, confermato da coordinate
+
+http://www.lynx.com/resource/place/4:
+  status: approved
+  name: Italy
+  wikidata: Q38
+  gnd: 4027833-5
+  tgn: '1000080'
+  geonames: '3175395'
+  method: manual
+
+http://www.lynx.com/resource/place/5:
+  status: proposed
+  name: Marburg
+  wikidata: Q3869
+  gnd: 4037446-4
+  geonames: '6559132'
+  method: llm
+  confidence: 0.9
+  reason: La scelta più coerente è Marburgo, che corrisponde meglio al contesto di un luogo geografico principale.
+
+http://www.lynx.com/resource/place/6:
+  status: proposed
+  name: Bonn
+  wikidata: Q586
+  gnd: 4007666-0
+  tgn: '7005090'
+  geonames: '3247450'
+  method: llm
+  confidence: 0.9
+  reason: La scelta più coerente è Q586 poiché si riferisce a Bonn come città extracircondariale della Germania con coordinate simili.
+
+http://www.lynx.com/resource/place/7:
+  status: proposed
+  name: Bochum
+  wikidata: Q2103
+  gnd: 4007328-2
+  geonames: '3221109'
+  method: llm
+  confidence: 0.95
+  reason: La localizzazione geografica e le informazioni principali corrispondono esattamente a Bochum come città della Renania Settentrionale-Vestfalia in Germania.
+
+http://www.lynx.com/resource/place/8:
+  status: approved
+  name: Rome
+  wikidata: Q220
+  gnd: 4050471-2
+  tgn: '7000874'
+  geonames: '3169070'
+  method: graph
+  reason: identificativo già presente nell'RDF
+
+http://www.lynx.com/resource/place/9:
+  status: approved
+  name: Baiae
+  wikidata: Q123158834
+  method: exact
+  confidence: 1.0
+  reason: unico candidato con lo stesso nome, confermato da coordinate
+
+http://www.lynx.com/resource/place/Horti%20Galataea%20di%20Sartorio:
+  status: approved
+  name: Horti Galataea di Sartorio
+  wikidata: Q61000620
+  method: graph
+  reason: identificativo già presente nell'RDF
+
+http://www.lynx.com/resource/place/Monaco%20di%20Baviera:
+  status: approved
+  name: Monaco di Baviera
+  wikidata: Q1726
+  gnd: 4127793-4
+  tgn: '7004333'
+  geonames: '2867714'
+  method: graph
+  reason: identificativo già presente nell'RDF
+
+http://www.lynx.com/resource/site/1:
+  status: approved
+  name: Villa di Tiberio
+  wikidata: Q3558833
+  method: exact
+  confidence: 1.0
+  reason: unico candidato con lo stesso nome, confermato da coordinate
+
+http://www.lynx.com/resource/site/2:
+  status: approved
+  name: Villa di Domiziano
+  wikidata: Q4012726
+  method: exact
+  confidence: 1.0
+  reason: unico candidato con lo stesso nome, confermato da coordinate
+
+http://www.lynx.com/resource/site/N/A:
+  status: rejected
+  name: N/A
+  method: manual
+  reason: cella del sito da svuotare nella Scheda Catalogo
